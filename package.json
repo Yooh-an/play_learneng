@@ -19,8 +19,8 @@
     "immer": "^10.1.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.21.3",
-    "uuid": "^9.0.1",
+    "react-router-dom": "^7.18.8",
+    "uuid": "^11.1.1",
     "zustand": "^4.5.0"
   },
   "devDependencies": {
@@ -31,7 +31,7 @@
     "@types/uuid": "^10.0.0",
     "@typescript-eslint/eslint-plugin": "^6.19.1",
     "@typescript-eslint/parser": "^6.19.1",
-    "@vitejs/plugin-react": "^4.2.1",
+    "@vitejs/plugin-react": "^4.5.0",
     "autoprefixer": "^10.4.16",
     "eslint": "^8.56.0",
     "eslint-plugin-react": "^7.33.2",
@@ -39,6 +39,6 @@
     "postcss": "^8.4.32",
     "tailwindcss": "^3.4.0",
     "typescript": "^5.3.3",
-    "vite": "^4.5.1"
+    "vite": "^6.4.6"
   }
 }
